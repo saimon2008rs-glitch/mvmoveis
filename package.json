@@ -14,7 +14,7 @@
     "db:migrate": "drizzle-kit migrate",
     "dev:static": "vite --host 0.0.0.0 --port ${PORT:-3000} --strictPort",
     "build:static": "vite build",
-    "build:pages": "vite build --base=/mvmoveis/ --outDir ../docs"
+    "build:pages": "vite build --base=/mvmoveis/ --outDir ../docs && touch docs/.nojekyll"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1164.0",
