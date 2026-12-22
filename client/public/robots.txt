@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://saimon2008rs-glitch.github.io/mvmoveis/sitemap.xml

@@ -18,3 +18,4 @@ Criar um site de vendas de móveis com o nome MV Móveis, preparado para apresen
 - A sacola funciona apenas no navegador e nesta sessão; não há persistência entre sessões.
 - Checkout, cobrança, envio de pedidos, formulário conectado, contato externo, contas e inventário não são oferecidos nem devem ser apresentados como conectados.
 - O projeto não publica automaticamente o site; salvar no GitHub e publicar no domínio são ações separadas.
+ - O site estático deverá ser publicado publicamente pelo GitHub Pages no endereço do projeto `https://saimon2008rs-glitch.github.io/mvmoveis/`; o conteúdo público e a verificação do Search Console devem usar esse endereço, não a URL do repositório nem `github.dev`.

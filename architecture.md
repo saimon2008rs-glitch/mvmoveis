@@ -26,3 +26,4 @@ Loja virtual de móveis com experiência de navegação de página única, em po
 
 ## Implementação
 `client/src/pages/Home.tsx` contém a página e o estado local da vitrine; `client/src/index.css` define o sistema visual responsivo; `client/public/images/` guarda as fotografias locais da vitrine; `public/manus-routes.json` declara rotas fonte para o runtime. A infraestrutura de servidor e banco permanece desativada, pois não há requisito para recursos persistentes ou integrações nesta primeira entrega.
+ O build `pnpm build:pages` gera em `docs/` um site estático com base `/mvmoveis/`, pronto para o GitHub Pages (origem `main`, pasta `/docs`). O HTML inicial inclui conteúdo público para indexação, canonical/OG, a meta tag de Search Console, além de `robots.txt` e `sitemap.xml`. O preview gerenciado do Manus mantém o build padrão e os seus paths de raiz.
